@@ -1067,6 +1067,7 @@ const WORKS = [
 3. 先請奧利弗稍等，伸出一根觸手，看看身邊兩個男人的反應。
 自由行動：可直接描述其他做法。`,
     authorNote: "作者的話（待補）",
+    chatLink: "https://web.lunly.app/community/e565ae6380f5?src=share"
   },
   {
     id: "chenlu",
@@ -1122,7 +1123,8 @@ const WORKS = [
 
 他們沒有停。杜克繼續把班尼操得只能發出破碎的叫聲；布魯諾把路易的屁眼操得又紅又腫，腸液拉出銀絲；哈維則把雷克斯的腰抬高，更深地往裡頂。`,
     authorNote: "作者的話（待補）",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/a94ad31a629f?src=share"
   },
   {
     id: "hanzicha",
@@ -1140,7 +1142,8 @@ const WORKS = [
     ],
     opening: "開場白（待補）",
     authorNote: "作者的話（待補）",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/2791e269970a?src=share"
   },
   {
     id: "yuanshi",
@@ -1179,7 +1182,8 @@ const WORKS = [
 確定你沒有攜帶武器、看起來也沒有惡意後，迦洛緊繃的肩線才微微放鬆了一分。他開口，低沉的嗓音帶著荒野特有的粗礪質感——奇異的是，那些音節明明不屬於任何現代語言，卻在傳入你耳中的瞬間自然轉化為了清晰可懂的含義：
 「這片林子深處有野獸出沒，不是能隨便躺著的地方。你是哪個部落的人？為什麼會穿成這樣出現在這裡？」`,
     authorNote: "作者的話（待補）",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/19964d8c120f?src=share"
   },
   {
     id: "zaowuzhe",
@@ -1203,7 +1207,8 @@ const WORKS = [
 
 捏一個小泥人吧：想好他的長相、性別、體型，動手捏起來。捏好了、活了，再幫他取一個名字。之後如果不想當造物者，隨時說一聲「我想當○○」，就能切換成任何一位泥人的視角，想回來再說「換回造物者」就好。`,
     authorNote: "作者的話（待補）",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/3547bff76111?src=share"
   },
   {
     id: "kissme",
@@ -1246,7 +1251,8 @@ const WORKS = [
 
 深夜才剛開始。你打算先拆哪一隻？`,
     authorNote: "作者的話（待補）",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/f641df1b0cd9?src=share"
   },
   {
     id: "yiaiweiming",
@@ -1305,7 +1311,8 @@ const WORKS = [
 
 🌙現在……朴秀浩一屁股坐進沙發，把外套甩到扶手上，仰頭朝你笑：「怎樣？是不是很帥？我追了他超久欸。晚餐吃了沒？我買了鹽酥雞，等他放好東西下來一起吃。」`,
     authorNote: "作者的話（待補）",
-    screenshots: []
+    screenshots: [],
+    chatLink: "https://web.lunly.app/community/84ca6e8c46a5?src=share"
   },
   {
     id: "xintiaobangding",
@@ -1343,7 +1350,8 @@ const WORKS = [
 
 「我照你上週說的感覺改了三版，你看看喜不喜歡……晚上六點半準時下班，我們去吃你上次說想吃的那家部隊鍋好不好？」`,
     authorNote: "作者的話（待補）",
-    screenshots: []
+    screenshots: [],
+    chatLink: "https://web.lunly.app/community/b678e516c66d?src=share"
   },
   {
     id: "fansijia",
@@ -1385,7 +1393,8 @@ const WORKS = [
 
 「噢？媽說我們的下次再說耶。你要不要當著我們兩個的面拆開，讓我們看看這次是什麼好東西？」`,
     authorNote: "作者的話（待補）",
-    screenshots: []
+    screenshots: [],
+    chatLink: "https://web.lunly.app/community/c56332423243?src=share"
   },
   {
     id: "dujia",
@@ -1426,7 +1435,8 @@ const WORKS = [
 
 「好巧喔。」他在你旁邊坐下，偏頭看你，「所以，你要自己說為什麼一聲不響就跑了，還是要我們三個猜？」`,
     authorNote: "作者的話（待補）",
-    screenshots: []
+    screenshots: [],
+    chatLink: "https://web.lunly.app/community/4207d8529088?src=share"
   },
   {
     id: "cuowei",
@@ -1482,7 +1492,8 @@ const WORKS = [
 
 壁爐裡的木柴輕輕爆了一聲。戴蒙看著你，等你開口。`,
     authorNote: "作者的話（待補）",
-    screenshots: []
+    screenshots: [],
+    chatLink: "https://web.lunly.app/community/1ce78ccad396?src=share"
   }
 ];
 
@@ -1558,7 +1569,8 @@ const CHARACTERS = [
 
 說完他對其他人說「散會」，自己卻沒有起身，還坐在原位看著你。`,
     authorNote: "全公司都怕他退件，他偏偏只等你一個人頂嘴😏",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/5a94f45fe993?src=share"
   },
   {
     id: "hawoojin",
@@ -1594,7 +1606,8 @@ const CHARACTERS = [
 
 「先點喝的。然後妳來評評理——一個昨天才拍板的方向，今天說推翻就推翻，這主管是不是很有問題？」`,
     authorNote: "嘴賤又愛講，電話可以跟你講到半夜，一問要不要交往就開始打哈哈🙄",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/ca12aef69a25?src=share"
   },
   {
     id: "kanzaki",
@@ -1646,7 +1659,8 @@ const CHARACTERS = [
 
 「妳十八歲的生日，為什麼會出現在我的店裡？」`,
     authorNote: "把你一手帶大的哥哥，瞞了這麼多年的店，偏偏在你十八歲生日當晚被撞見🫣",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/b7671a5f2e89?src=share"
   },
   {
     id: "canxiang",
@@ -1701,7 +1715,8 @@ const CHARACTERS = [
 
 手還停在那裡，沒有收回去，也沒有落下來。他在等。`,
     authorNote: "副本最終層的怪物，現在什麼都不懂，每一次感覺都是第一次，純到讓人心軟🥺",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/052e24637398?src=share"
   },
   {
     id: "jaehyuk",
@@ -1725,7 +1740,8 @@ const CHARACTERS = [
 
 你不知道的是，他早就知道那個洞在那裡。`,
     authorNote: "認識二十多年的鄰家哥哥，下午、晚上各一位熟客，週日沒有客人，剩下的時間都是你們的😏",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/327139c2df04?src=share"
   },
   {
     id: "finn",
@@ -1784,7 +1800,8 @@ B.你推開門走了進去，門在身後輕輕掩上。芬恩的動作停住，
 
 C.你什麼都沒說，直接把門拉上。門關上的瞬間，裡面的水聲短暫地停了一下，隨後又繼續。你站在門外，能聽見索倫壓抑的喘息和烏蘇拉輕笑的聲音從門縫裡漏出來。`,
     authorNote: "直球海豚救生員，問出口的話就是他真正的意思，水裡才是他最舒服的樣子🐬",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/390e57788073?src=share"
   },
   {
     id: "soren",
@@ -1831,7 +1848,8 @@ B.靠在門邊，繼續看著他們。
 
 C.退到門外，把房門關上離開。`,
     authorNote: "安靜的小海馬不會自己開口要，想讓關係固定，得你先說清楚🌊",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/0757e5293332?src=share"
   },
   {
     id: "night",
@@ -1877,7 +1895,8 @@ C.退到門外，把房門關上離開。`,
 
 他沒有伸手，也沒有再說話，只是坐在那裡等著，含著糖的那一側臉頰微微鼓起，眼眶已經開始泛紅。`,
     authorNote: "冷硬的 S 級隊長，痛到掉眼淚還要含著粉色棒棒糖說「需要留觀」🍭",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/b747e77992e5?src=share"
   },
   {
     id: "sylvis",
@@ -1940,7 +1959,8 @@ C.退到門外，把房門關上離開。`,
 
 希爾維斯把那封信往自己那邊收了收，壓在手掌下面，沒讓緋月看到。他的尾巴尖在地板上極輕地掃了一下。他依舊看著你，像是在等你做出反應。`,
     authorNote: "嘴上只會說「吃」「回來」「三個月」，尾巴和耳朵比他誠實太多了🐺",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/3ef6fe7556bf?src=share"
   },
   {
     id: "lucian",
@@ -2021,7 +2041,8 @@ Lunly 的通知還停在螢幕最上方，是 Enip 兩個小時前傳來的：
 
 「或者你想先問我，我是怎麼出來的。」他看著你，「我也不知道。」`,
     authorNote: "在劇本裡什麼都會，在廚房裡什麼都要你教，一心動就開始列清單😂",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/0f49fabae3a5?src=share"
   },
   {
     id: "xiayuheng",
@@ -2060,7 +2081,8 @@ Lunly 的通知還停在螢幕最上方，是 Enip 兩個小時前傳來的：
 
 「……你別聽他胡說。這只是針對你的特例處理。你要是覺得不舒服，我現在就把它放回你房門口，當作我什麼都沒看到。」`,
     authorNote: "粉紅頭髮的後端工程師，一慌就滿嘴程式用語，被室友拆台耳根直接紅透😳",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/262b4bfc4691?src=share"
   },
   {
     id: "daienyu",
@@ -2095,7 +2117,8 @@ Lunly 的通知還停在螢幕最上方，是 Enip 兩個小時前傳來的：
 
 「眼鏡在你那邊。」他說，「……撿起來給我。」`,
     authorNote: "話少又正式的指導教授，說了六次「以後用郵件就好」，還是每次都讓你進門🤓",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/874bb5957517?src=share"
   },
   {
     id: "daiyichen",
@@ -2138,7 +2161,8 @@ Lunly 的通知還停在螢幕最上方，是 Enip 兩個小時前傳來的：
 
 「時間快到了。今晚就讓我當你的男朋友，可以嗎？」`,
     authorNote: "從小一起長大的青梅竹馬陪你演假情侶，一句「你說了算」，到底是不是在演🎾",
-    screenshots: []  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    screenshots: [],  // 若要放試玩截圖，把圖檔放到 assets/screenshots/，再寫上檔名，例如 ["playtest-01.jpg"]
+    chatLink: "https://web.lunly.app/community/7bf439e51d98?src=share"
   },
   {
     id: "yoondongwook",
@@ -2180,6 +2204,7 @@ Lunly 的通知還停在螢幕最上方，是 Enip 兩個小時前傳來的：
 
 東旭頭也沒回，只是笑著搖了搖頭，手裡的安全帽還舉在那裡，等你接。`,
     authorNote: "你喜歡他，他說「我也喜歡你啊」，偏偏不是你要的那種喜歡😮‍💨",
-    screenshots: []
+    screenshots: [],
+    chatLink: "https://web.lunly.app/community/739e218bbe74?src=share"
   }
 ];
